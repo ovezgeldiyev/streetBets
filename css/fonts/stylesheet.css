@@ -1,0 +1,28 @@
+@font-face {
+  font-family: "Segoe UI";
+  src: url("segoeuibd.ttf") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Segoe UI";
+  src: url("seguibl.ttf") format("woff");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Swiss";
+  src: url("Swiss721BT-BlackCondensed.ttf") format("woff");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Helvetica Neue LT Com";
+  src: url("HelveticaNeueLTCom-Lt.ttf") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,325 @@
+// 1500px
+@include xxxxlg-xxxxxlg {
+  h1 {
+    font-size: 55px;
+  }
+  h2 {
+    font-size: 45px;
+    &.big {
+      font-size: 55px;
+    }
+  }
+  h3 {
+    font-size: 75px;
+    &.big {
+      font-size: 80px;
+    }
+  }
+  h4 {
+    font-size: 40px;
+    &.sm {
+      font-size: 35px;
+    }
+  }
+  h6 {
+    font-size: 30px;
+    &.sm {
+      font-size: 25px;
+    }
+  }
+  p {
+    &.lg {
+      font-size: 24px;
+      line-height: 30px;
+    }
+    &.ex {
+      font-size: 22px;
+    }
+    &.big {
+      font-size: 18px;
+    }
+  }
+  .button {
+    &.primary {
+      font-size: 25px;
+      padding: 20px;
+    }
+    &.secondary {
+      padding: 28px 50px;
+      font-size: 32px;
+    }
+  }
+  @include header-xxxxlg-xxxxxlg;
+  @include nav-xxxxlg-xxxxxlg;
+  @include hero-xxxxlg-xxxxxlg;
+  @include world-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  h1 {
+    font-size: 50px;
+  }
+  h2 {
+    font-size: 40px;
+    &.big {
+      font-size: 50px;
+    }
+  }
+  h3 {
+    font-size: 65px;
+    &.big {
+      font-size: 70px;
+    }
+  }
+  @include hero-xxxlg-xxxxlg;
+  @include about-xxxlg-xxxxlg;
+  @include token-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+  @include hero-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  h1 {
+    font-size: 45px;
+  }
+  h2 {
+    font-size: 35px;
+    &.big {
+      font-size: 40px;
+    }
+  }
+  h3 {
+    font-size: 55px;
+    &.big {
+      font-size: 60px;
+    }
+  }
+  h4 {
+    font-size: 35px;
+    &.sm {
+      font-size: 30px;
+    }
+  }
+  h6 {
+    font-size: 25px;
+    &.sm {
+      font-size: 22px;
+    }
+  }
+  p {
+    &.lg {
+      font-size: 22px;
+      line-height: 30px;
+    }
+    &.ex {
+      font-size: 20px;
+      line-height: 25px;
+    }
+    &.big {
+      font-size: 16px;
+      line-height: 24px;
+    }
+  }
+  .button {
+    &.primary {
+      font-size: 20px;
+      padding: 17px;
+    }
+    &.secondary {
+      padding: 20px 30px;
+      font-size: 25px;
+    }
+  }
+  .anchor {
+    top: -100px;
+  }
+  @include hero-xlg-xxlg;
+  @include header-xlg-xxlg;
+  @include nav-xlg-xxlg;
+  @include project-xlg-xxlg;
+  @include info-xlg-xxlg;
+  @include token-xlg-xxlg;
+  @include charity-xlg-xxlg;
+  @include world-xlg-xxlg;
+  @include book-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  h1 {
+    font-size: 40px;
+  }
+  h2 {
+    font-size: 30px;
+    &.big {
+      font-size: 35px;
+    }
+  }
+  h3 {
+    font-size: 45px;
+    &.big {
+      font-size: 50px;
+    }
+  }
+  h4 {
+    font-size: 30px;
+    &.sm {
+      font-size: 25px;
+    }
+  }
+  @include header-lg-xlg;
+  @include nav-lg-xlg;
+  @include hero-lg-xlg;
+  @include meet-lg-xlg;
+}
+// 930px
+@include md-lg {
+  @include hero-md-lg;
+  @include about-md-lg;
+  @include info-md-lg;
+  @include token-md-lg;
+  @include charity-md-lg;
+  @include community-md-lg;
+  @include book-md-lg;
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  h1 {
+    font-size: 35px;
+  }
+  h2 {
+    font-size: 25px;
+    padding-bottom: 3px;
+    &::before {
+      height: 3px;
+    }
+    &.big {
+      font-size: 30px;
+    }
+  }
+  h3 {
+    font-size: 35px;
+    &.big {
+      font-size: 40px;
+    }
+  }
+  h4 {
+    font-size: 25px;
+    &.sm {
+      font-size: 22px;
+    }
+  }
+  h6 {
+    font-size: 22px;
+    &.sm {
+      font-size: 18px;
+    }
+  }
+  p {
+    &.lg {
+      font-size: 20px;
+      line-height: 30px;
+    }
+    &.ex {
+      font-size: 16px;
+      line-height: 24px;
+    }
+    &.big {
+      font-size: 15px;
+      line-height: 22px;
+    }
+  }
+  .anchor {
+    top: -70px;
+  }
+  .button {
+    &.primary {
+      font-size: 16px;
+      padding: 15px;
+    }
+    &.secondary {
+      padding: 18px 24px;
+      font-size: 20px;
+    }
+  }
+  .input {
+    padding: 20px 15px;
+    button {
+      width: 35px;
+      height: 35px;
+    }
+    input {
+      border-width: 3px;
+      padding: 24px 15px 24px 65px;
+      font-size: 18px;
+    }
+  }
+  @include hero-sm-md;
+  @include about-sm-md;
+  @include project-sm-md;
+  @include meet-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  @include hero-sm-md-extra;
+  @include meet-sm-md-extra;
+  @include world-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  h2 {
+    &.big {
+      font-size: 25px;
+    }
+  }
+  h3 {
+    font-size: 30px;
+    &.big {
+      font-size: 32px;
+    }
+  }
+  p {
+    &.lg {
+      font-size: 17px;
+      line-height: 24px;
+    }
+    &.big {
+      font-size: 15px;
+      line-height: 22px;
+    }
+  }
+  .input {
+    padding: 15px 15px;
+    button {
+      width: 25px;
+      height: 25px;
+    }
+    input {
+      border-width: 3px;
+      padding: 20px 15px 20px 50px;
+      font-size: 15px;
+    }
+  }
+  @include hero-xsm-sm;
+  @include about-xsm-sm;
+  @include info-xsm-sm;
+  @include token-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  @include hero-xxsm-xsm;
+}
+// 390px
+@include xxxsm-xxsm {
+  // @include hero-xxxsm-xxsm;
+}
